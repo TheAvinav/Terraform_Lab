@@ -1,0 +1,23 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Backup files
+*.backup
+
+# Lock files
+.terraform.lock.hcl# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Backup files
+*.backup
+
+# Lock files
+.terraform.lock.hcl
